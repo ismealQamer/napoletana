@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Napoletana — Ristorante Italiano</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Internal CSS -->
+  <style>
+    .cta-strip {
+      background: var(--clr-card);
+      border-top: 1px solid var(--clr-border);
+      border-bottom: 1px solid var(--clr-border);
+      padding: 3.5rem 1.5rem;
+      text-align: center;
+    }
+    .menu-cols { display: grid; grid-template-columns: 1fr 2.4fr; gap: 3.5rem; align-items: start; }
+    @media(max-width:860px){ .menu-cols { grid-template-columns: 1fr; } }
+    @media(max-width:600px){ .stats-inner { grid-template-columns: 1fr 1fr; } }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <i class="fa-solid fa-fire-flame-simple"></i> Napoletana
+    </a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html" class="active">Home</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contact.html">Contatti</a></li>
+      <li><a href="contact.html#reserve" class="nav-reserve">Prenota</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-content">
+    <span class="hero-tagline">Napoli · Roma · Il Cairo</span>
+    <h1>L'Arte della<br /><em>Cucina Italiana</em></h1>
+    <div class="hero-rule"></div>
+    <p>Ricette artigianali tramandate di generazione in generazione, servite in un'atmosfera di eleganza senza tempo.</p>
+    <div class="hero-ctas">
+      <a href="contact.html#reserve" class="btn btn-primary"><i class="fa-solid fa-calendar-days"></i> Prenota un Tavolo</a>
+      <a href="#menu" class="btn btn-outline"><i class="fa-solid fa-utensils"></i> Il Menù</a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS -->
+<div class="stats-strip">
+  <div class="stats-inner">
+    <div><span class="stat-num">1998</span><span class="stat-lbl">Fondato</span></div>
+    <div><span class="stat-num">47+</span><span class="stat-lbl">Piatti Firmati</span></div>
+    <div><span class="stat-num">12k</span><span class="stat-lbl">Ospiti / Mese</span></div>
+    <div><span class="stat-num">3</span><span class="stat-lbl">Premi Vinti</span></div>
+  </div>
+</div>
+
+<!-- FEATURES -->
+<section class="bg-surface">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Perché Sceglierci</span>
+      <h2>La Promessa Napoletana</h2>
+      <p>Ogni visita è un viaggio nella campagna italiana — nel sapore, nel calore e nello spirito.</p>
+    </div>
+    <div class="features-grid">
+      <div class="feature-card reveal delay-1">
+        <span class="feature-icon"><i class="fa-solid fa-wheat-awn"></i></span>
+        <h4>Ingredienti Importati</h4>
+        <p>Farina da Napoli, pomodori San Marzano, Parmigiano Reggiano stagionato 24 mesi.</p>
+      </div>
+      <div class="feature-card reveal delay-2">
+        <span class="feature-icon"><i class="fa-solid fa-fire-flame-curved"></i></span>
+        <h4>Forni a Legna</h4>
+        <p>Le nostre pizze cuociono a 450°C in autentici forni a legna Forno Bravo, come a Napoli.</p>
+      </div>
+      <div class="feature-card reveal delay-3">
+        <span class="feature-icon"><i class="fa-solid fa-wine-bottle"></i></span>
+        <h4>Cantina Selezionata</h4>
+        <p>Oltre 80 etichette italiane — Barolo, Brunello, e fresco Pinot Grigio per ogni piatto.</p>
+      </div>
+      <div class="feature-card reveal delay-4">
+        <span class="feature-icon"><i class="fa-solid fa-star"></i></span>
+        <h4>Chef Premiati</h4>
+        <p>La cucina è guidata dallo Chef Marco Vitali, formatosi a Firenze e riconosciuto dal Gambero Rosso.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section id="menu">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Il Nostro Menù</span>
+      <h2>Un Assaggio d'Italia</h2>
+      <p>Dagli antipasti delicati ai secondi ricchi — un viaggio culinario attraverso le migliori regioni italiane.</p>
+    </div>
+
+    <div class="menu-cols">
+      <div class="reveal">
+        <h6 style="margin-bottom:1rem;">Categorie</h6>
+        <ul class="list-gold" style="margin-bottom:2.5rem;">
+          <li><i class="fa-solid fa-circle"></i> Antipasti</li>
+          <li><i class="fa-solid fa-circle"></i> Zuppe &amp; Insalate</li>
+          <li><i class="fa-solid fa-circle"></i> Primi Piatti</li>
+          <li><i class="fa-solid fa-circle"></i> Secondi Piatti</li>
+          <li><i class="fa-solid fa-circle"></i> Pizze &amp; Focacce</li>
+          <li><i class="fa-solid fa-circle"></i> Dolci &amp; Desserts</li>
+          <li><i class="fa-solid fa-circle"></i> Bevande &amp; Vini</li>
+        </ul>
+
+        <h6 style="margin-bottom:1rem;">I Nostri 5 Migliori Piatti</h6>
+        <ol class="list-numbered">
+          <li><span style="color:var(--clr-text);">Tagliatelle al Ragù della Casa</span></li>
+          <li><span style="color:var(--clr-text);">Pizza Margherita Bufala D.O.P.</span></li>
+          <li><span style="color:var(--clr-text);">Risotto ai Funghi Porcini</span></li>
+          <li><span style="color:var(--clr-text);">Ossobuco alla Milanese</span></li>
+          <li><span style="color:var(--clr-text);">Tiramisù della Nonna</span></li>
+        </ol>
+      </div>
+
+      <div class="reveal delay-1">
+        <div class="menu-table-wrap">
+          <table class="menu-table">
+            <thead>
+              <tr>
+                <th><i class="fa-solid fa-utensils" style="margin-right:.4rem;"></i>Piatto</th>
+                <th>Descrizione</th>
+                <th>Prezzo</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td class="dish-name">Bruschetta al Pomodoro</td>
+                <td class="dish-desc">Pane tostato, pomodori freschi, basilico, aceto balsamico</td>
+                <td class="price">EGP 85</td>
+              </tr>
+              <tr>
+                <td class="dish-name">Tagliatelle al Ragù</td>
+                <td class="dish-desc">Ragù di manzo e maiale, pasta all'uovo fatta a mano, Parmigiano</td>
+                <td class="price">EGP 195</td>
+              </tr>
+              <tr>
+                <td class="dish-name">Pizza Diavola</td>
+                <td class="dish-desc">Salame piccante calabrese, fiordilatte, Nduja, olio al peperoncino</td>
+                <td class="price">EGP 175</td>
+              </tr>
+              <tr>
+                <td class="dish-name">Risotto ai Porcini</td>
+                <td class="dish-desc">Riso Carnaroli, porcini secchi, olio al tartufo bianco, Grana Padano</td>
+                <td class="price">EGP 215</td>
+              </tr>
+              <tr>
+                <td class="dish-name">Ossobuco alla Milanese</td>
+                <td class="dish-desc">Stinco di vitello brasato, gremolata, risotto allo zafferano</td>
+                <td class="price">EGP 320</td>
+              </tr>
+              <tr>
+                <td class="dish-name">Tiramisù della Nonna</td>
+                <td class="dish-desc">Savoiardi, crema al mascarpone, caffè espresso, cacao amaro</td>
+                <td class="price">EGP 110</td>
+              </tr>
+              <tr>
+                <td class="dish-name">Panna Cotta al Limone</td>
+                <td class="dish-desc">Crema al limone di Amalfi, coulis di frutti di bosco, scorza candita</td>
+                <td class="price">EGP 95</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p style="margin-top:1rem;font-size:0.8rem;color:var(--clr-muted);">
+          <i class="fa-solid fa-circle-info" style="color:var(--clr-gold-dim);margin-right:.4rem;"></i>
+          Menù completo disponibile nel ristorante. Prezzi IVA inclusa.
+        </p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="bg-surface">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Galleria</span>
+      <h2>Dalla Nostra Cucina</h2>
+    </div>
+    <div class="gallery-grid reveal">
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=800&q=80" alt="Sala da pranzo" />
+        <div class="gallery-overlay"><span>La Nostra Sala</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1481931098730-318b6f776db0?w=600&q=80" alt="Pasta fresca" />
+        <div class="gallery-overlay"><span>Pasta Fresca</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=600&q=80" alt="Pizza" />
+        <div class="gallery-overlay"><span>Pizza a Legna</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=600&q=80" alt="Fine dining" />
+        <div class="gallery-overlay"><span>Alta Cucina</span></div>
+      </div>
+      <div class="gallery-item">
+        <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?w=600&q=80" alt="Piatto italiano" />
+        <div class="gallery-overlay"><span>Piatti di Stagione</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section style="padding:5rem 1.5rem;">
+  <div class="container">
+    <div class="quote-block reveal" style="max-width:680px;margin:0 auto;">
+      <blockquote>"La cucina è un'arte — e noi la viviamo ogni giorno."</blockquote>
+      <cite>— Chef Marco Vitali, Executive Chef &amp; Fondatore</cite>
+    </div>
+  </div>
+</section>
+
+<!-- CTA -->
+<div class="cta-strip">
+  <div class="container reveal">
+    <span class="section-label">Prenota Ora</span>
+    <h2 style="margin-bottom:.8rem;">Il Tuo Tavolo Ti Aspetta</h2>
+    <p style="max-width:440px;margin:0 auto 2rem;font-size:.92rem;">
+      Prenota online o chiamaci direttamente. Saremo lieti di ospitarti per una serata indimenticabile.
+    </p>
+    <div style="display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;">
+      <a href="contact.html#reserve" class="btn btn-primary"><i class="fa-solid fa-calendar-check"></i> Prenota Online</a>
+      <a href="tel:+201234567890" class="btn btn-outline"><i class="fa-solid fa-phone"></i> +20 123 456 7890</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text"><i class="fa-solid fa-fire-flame-simple"></i> Napoletana</span>
+      <p>Una celebrazione dell'autentica cucina italiana nel cuore del Cairo. Fatto con amore, servito con orgoglio dal 1998.</p>
+      <div class="social-icons">
+        <span class="social-icon"><i class="fa-brands fa-facebook-f"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-instagram"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-x-twitter"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-tripadvisor"></i></span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Navigazione</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Chi Siamo</a></li>
+        <li><a href="contact.html">Contatti</a></li>
+        <li><a href="contact.html#reserve">Prenotazioni</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Cucina</h5>
+      <ul>
+        <li><a href="#">Antipasti</a></li>
+        <li><a href="#">Pasta &amp; Risotto</a></li>
+        <li><a href="#">Pizze</a></li>
+        <li><a href="#">Secondi</a></li>
+        <li><a href="#">Dolci</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contatti</h5>
+      <ul>
+        <li><a href="#"><i class="fa-solid fa-location-dot" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> 14 Via Roma, Il Cairo</a></li>
+        <li><a href="tel:+201234567890"><i class="fa-solid fa-phone" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> +20 123 456 7890</a></li>
+        <li><a href="mailto:info@napoletana.eg"><i class="fa-solid fa-envelope" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> info@napoletana.eg</a></li>
+        <li><a href="https://maps.google.com" target="_blank"><i class="fa-solid fa-map" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Napoletana. Tutti i diritti riservati.</span>
+    <span>Fatto con <i class="fa-solid fa-heart" style="color:var(--clr-gold-dim);"></i> al Cairo</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contatti &amp; Prenotazioni — Napoletana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <!-- Internal CSS -->
+  <style>
+    .faq-section { background: var(--clr-surface); padding: 5rem 1.5rem; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <i class="fa-solid fa-fire-flame-simple"></i> Napoletana
+    </a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">Chi Siamo</a></li>
+      <li><a href="contact.html" class="active">Contatti</a></li>
+      <li><a href="#reserve" class="nav-reserve">Prenota</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="page-header-bg"></div>
+  <div class="page-header-content">
+    <span class="section-label">Siamo Qui per Te</span>
+    <h1>Contatti &amp; <em>Prenotazioni</em></h1>
+    <!-- Inline CSS: breadcrumb -->
+    <p style="font-size:.82rem;color:rgba(240,232,216,.5);font-family:'Cinzel',serif;letter-spacing:.12em;margin:0;">
+      <a href="index.html" style="color:var(--clr-gold);">Home</a>
+      <span style="margin:0 .5rem;">/</span>Contatti
+    </p>
+  </div>
+</header>
+
+<!-- CONTACT MAIN -->
+<section id="contact">
+  <div class="container">
+    <div class="contact-grid">
+
+      <!-- LEFT: Info -->
+      <div class="reveal">
+        <span class="section-label">Trovaci</span>
+        <h2 style="margin-bottom:1.5rem;">Vieni a Trovarci</h2>
+
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fa-solid fa-location-dot"></i></div>
+          <div class="contact-item-text">
+            <strong>Indirizzo</strong>
+            <span>14 Via Roma, Garden City, Il Cairo, Egitto</span><br />
+            <a href="https://maps.google.com" target="_blank" style="font-size:.8rem;color:var(--clr-gold);">
+              <i class="fa-solid fa-arrow-up-right-from-square" style="margin-right:.3rem;"></i>Apri in Google Maps
+            </a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fa-solid fa-phone"></i></div>
+          <div class="contact-item-text">
+            <strong>Telefono</strong>
+            <a href="tel:+201234567890">+20 123 456 7890</a><br />
+            <a href="tel:+201098765432" style="font-size:.86rem;">+20 109 876 5432</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fa-solid fa-envelope"></i></div>
+          <div class="contact-item-text">
+            <strong>Email</strong>
+            <a href="mailto:info@napoletana.eg">info@napoletana.eg</a><br />
+            <a href="mailto:prenotazioni@napoletana.eg" style="font-size:.86rem;">prenotazioni@napoletana.eg</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon"><i class="fa-brands fa-instagram"></i></div>
+          <div class="contact-item-text">
+            <strong>Social Media</strong>
+            <a href="https://instagram.com" target="_blank">@napoletana.cairo</a><br />
+            <a href="https://facebook.com" target="_blank" style="font-size:.86rem;">facebook.com/napoletanacairo</a>
+          </div>
+        </div>
+
+        <!-- Hours -->
+        <div class="hours-section">
+          <h4><i class="fa-regular fa-clock" style="color:var(--clr-gold-dim);margin-right:.6rem;"></i>Orari di Apertura</h4>
+          <table class="hours-table">
+            <tr><td>Lunedì</td><td>12:00 – 23:00</td></tr>
+            <tr><td>Martedì</td><td>12:00 – 23:00</td></tr>
+            <tr><td>Mercoledì</td><td>12:00 – 23:00</td></tr>
+            <tr><td>Giovedì</td><td>12:00 – 00:00</td></tr>
+            <tr class="today">
+              <td><strong>Venerdì</strong> <span style="font-size:.72rem;color:var(--clr-gold);">(Oggi)</span></td>
+              <td><strong>13:00 – 01:00</strong></td>
+            </tr>
+            <tr><td>Sabato</td><td>13:00 – 01:00</td></tr>
+            <tr><td>Domenica</td><td>13:00 – 23:00</td></tr>
+          </table>
+        </div>
+
+        <div class="map-placeholder">
+          <i class="fa-solid fa-map-location-dot"></i>
+          <span>14 Via Roma, Garden City, Il Cairo</span>
+          <a href="https://maps.google.com" target="_blank">
+            <i class="fa-solid fa-external-link" style="margin-right:.3rem;"></i>Apri Google Maps
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: Forms -->
+      <div class="reveal delay-1" id="reserve">
+        <div class="form-card">
+          <h3>Prenota un Tavolo</h3>
+          <p>Prenota online — confermeremo entro 2 ore.</p>
+
+          <!-- Tabs -->
+          <div class="form-tabs">
+            <button class="form-tab active" onclick="switchTab('reservation')">
+              <i class="fa-solid fa-calendar-days" style="margin-right:.4rem;"></i>Prenota
+            </button>
+            <button class="form-tab" onclick="switchTab('contact')">
+              <i class="fa-solid fa-envelope" style="margin-right:.4rem;"></i>Scrivici
+            </button>
+            <button class="form-tab" onclick="switchTab('account')">
+              <i class="fa-solid fa-user" style="margin-right:.4rem;"></i>Account
+            </button>
+          </div>
+
+          <!-- Success -->
+          <div id="formSuccess">
+            <i class="fa-solid fa-circle-check"></i>
+            <span>Grazie! La tua richiesta è stata ricevuta. Ti contatteremo a breve.</span>
+          </div>
+
+          <!-- RESERVATION PANEL -->
+          <div id="panel-reservation" class="form-panel active">
+            <form id="reservationForm" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-fname">Nome <span class="required">*</span></label>
+                  <input type="text" id="res-fname" name="firstName" placeholder="Marco" required />
+                  <span class="error-msg" id="res-fnameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="res-lname">Cognome <span class="required">*</span></label>
+                  <input type="text" id="res-lname" name="lastName" placeholder="Rossi" required />
+                  <span class="error-msg" id="res-lnameError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="res-email">Indirizzo Email <span class="required">*</span></label>
+                <input type="email" id="res-email" name="email" placeholder="nome@azhar.edu.eg" required />
+                <span class="error-msg" id="res-emailError"></span>
+                <!-- Inline CSS hint -->
+                <small style="display:block;margin-top:.3rem;font-size:.75rem;color:var(--clr-muted);">
+                  <i class="fa-solid fa-circle-info" style="margin-right:.3rem;color:var(--clr-gold-dim);"></i>Deve terminare con @azhar.edu.eg
+                </small>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-phone">Telefono <span class="required">*</span></label>
+                  <input type="tel" id="res-phone" name="phone" placeholder="+20 100 000 0000" required />
+                  <span class="error-msg" id="res-phoneError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="res-guests">Numero Ospiti <span class="required">*</span></label>
+                  <select id="res-guests" name="guests" required>
+                    <option value="">Seleziona…</option>
+                    <option value="1">1 Ospite</option>
+                    <option value="2">2 Ospiti</option>
+                    <option value="3">3 Ospiti</option>
+                    <option value="4">4 Ospiti</option>
+                    <option value="5">5 Ospiti</option>
+                    <option value="6">6 Ospiti</option>
+                    <option value="7-10">7–10 Ospiti</option>
+                    <option value="10+">10+ Ospiti (Sala Privata)</option>
+                  </select>
+                  <span class="error-msg" id="res-guestsError"></span>
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="res-date">Data Preferita <span class="required">*</span></label>
+                  <input type="date" id="res-date" name="date" required />
+                  <span class="error-msg" id="res-dateError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="res-time">Orario Preferito <span class="required">*</span></label>
+                  <select id="res-time" name="time" required>
+                    <option value="">Seleziona…</option>
+                    <option value="12:00">12:00</option>
+                    <option value="13:00">13:00</option>
+                    <option value="14:00">14:00</option>
+                    <option value="19:00">19:00</option>
+                    <option value="20:00">20:00</option>
+                    <option value="21:00">21:00</option>
+                    <option value="22:00">22:00</option>
+                  </select>
+                  <span class="error-msg" id="res-timeError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="res-occasion">Occasione Speciale</label>
+                <select id="res-occasion" name="occasion">
+                  <option value="">Nessuna</option>
+                  <option value="birthday">Compleanno</option>
+                  <option value="anniversary">Anniversario</option>
+                  <option value="business">Cena di Lavoro</option>
+                  <option value="proposal">Proposta di Matrimonio</option>
+                  <option value="other">Altro</option>
+                </select>
+              </div>
+
+              <div class="form-group">
+                <label for="res-notes">Richieste Speciali</label>
+                <textarea id="res-notes" name="notes" placeholder="Intolleranze, allergie, preferenze di posto…"></textarea>
+              </div>
+
+              <div class="form-group">
+                <div class="checkbox-group">
+                  <input type="checkbox" id="res-agree" name="agree" required />
+                  <label for="res-agree">Accetto la policy di prenotazione di Napoletana. Le cancellazioni devono essere effettuate almeno 24 ore prima. <span class="required">*</span></label>
+                </div>
+                <span class="error-msg" id="res-agreeError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:.9rem;">
+                <i class="fa-solid fa-calendar-check"></i> Conferma Prenotazione
+              </button>
+            </form>
+          </div>
+
+          <!-- CONTACT PANEL -->
+          <div id="panel-contact" class="form-panel">
+            <form id="contactForm" novalidate>
+
+              <div class="form-row">
+                <div class="form-group">
+                  <label for="con-name">Nome Completo <span class="required">*</span></label>
+                  <input type="text" id="con-name" name="name" placeholder="Il tuo nome" required />
+                  <span class="error-msg" id="con-nameError"></span>
+                </div>
+                <div class="form-group">
+                  <label for="con-email">Email <span class="required">*</span></label>
+                  <input type="email" id="con-email" name="email" placeholder="nome@azhar.edu.eg" required />
+                  <span class="error-msg" id="con-emailError"></span>
+                </div>
+              </div>
+
+              <div class="form-group">
+                <label for="con-subject">Oggetto <span class="required">*</span></label>
+                <select id="con-subject" name="subject" required>
+                  <option value="">Seleziona un argomento…</option>
+                  <option value="reservation">Informazioni Prenotazione</option>
+                  <option value="catering">Catering &amp; Eventi</option>
+                  <option value="feedback">Feedback &amp; Recensioni</option>
+                  <option value="press">Stampa &amp; Media</option>
+                  <option value="other">Altro</option>
+                </select>
+                <span class="error-msg" id="con-subjectError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="con-message">Messaggio <span class="required">*</span></label>
+                <textarea id="con-message" name="message" rows="5" placeholder="Scrivi qui il tuo messaggio…" required></textarea>
+                <span class="error-msg" id="con-messageError"></span>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:.9rem;">
+                <i class="fa-solid fa-paper-plane"></i> Invia Messaggio
+              </button>
+            </form>
+          </div>
+
+          <!-- ACCOUNT PANEL -->
+          <div id="panel-account" class="form-panel">
+            <form id="accountForm" novalidate>
+              <p style="font-size:.87rem;color:var(--clr-muted);margin-bottom:1.5rem;">
+                Accedi per gestire le tue prenotazioni e preferenze con Napoletana.
+              </p>
+
+              <div class="form-group">
+                <label for="acc-email">Indirizzo Email <span class="required">*</span></label>
+                <input type="email" id="acc-email" name="email" placeholder="nome@azhar.edu.eg" required />
+                <span class="error-msg" id="acc-emailError"></span>
+                <small style="display:block;margin-top:.3rem;font-size:.75rem;color:var(--clr-muted);">
+                  <i class="fa-solid fa-circle-info" style="margin-right:.3rem;color:var(--clr-gold-dim);"></i>Deve terminare con @azhar.edu.eg
+                </small>
+              </div>
+
+              <div class="form-group">
+                <label for="acc-password">Password <span class="required">*</span></label>
+                <input type="password" id="acc-password" name="password" placeholder="Minimo 8 caratteri" required />
+                <span class="error-msg" id="acc-passwordError"></span>
+                <small style="display:block;margin-top:.3rem;font-size:.75rem;color:var(--clr-muted);">
+                  <i class="fa-solid fa-lock" style="margin-right:.3rem;color:var(--clr-gold-dim);"></i>Almeno 8 caratteri richiesti
+                </small>
+              </div>
+
+              <div class="form-group">
+                <label for="acc-fullname">Nome Completo <span class="required">*</span></label>
+                <input type="text" id="acc-fullname" name="fullname" placeholder="Il tuo nome completo" required />
+                <span class="error-msg" id="acc-fullnameError"></span>
+              </div>
+
+              <div class="form-group">
+                <label for="acc-phone">Numero di Telefono</label>
+                <input type="tel" id="acc-phone" name="phone" placeholder="+20 100 000 0000" />
+                <span class="error-msg" id="acc-phoneError"></span>
+              </div>
+
+              <div class="form-group">
+                <div class="checkbox-group">
+                  <input type="checkbox" id="acc-newsletter" name="newsletter" />
+                  <label for="acc-newsletter">Iscriviti alla nostra newsletter per offerte esclusive e menù stagionali.</label>
+                </div>
+              </div>
+
+              <button type="submit" class="btn btn-primary" style="width:100%;justify-content:center;padding:.9rem;">
+                <i class="fa-solid fa-right-to-bracket"></i> Accedi / Registrati
+              </button>
+            </form>
+          </div>
+
+        </div><!-- /form-card -->
+      </div><!-- /RIGHT -->
+    </div><!-- /contact-grid -->
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="faq-section">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Domande Frequenti</span>
+      <h2>FAQ</h2>
+    </div>
+    <div style="max-width:720px;margin:0 auto;" class="reveal">
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Accettate clienti senza prenotazione?
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">Sì, accettiamo clienti senza prenotazione in base alla disponibilità dei tavoli. Tuttavia, consigliamo vivamente di prenotare, soprattutto nei fine settimana e per gruppi di 4 o più persone.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Esiste un codice di abbigliamento?
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">Manteniamo un codice smart casual. Si prega di non indossare abbigliamento sportivo o da spiaggia nella sala principale. Un abbigliamento elegante è sempre apprezzato.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Offrite opzioni per esigenze alimentari speciali?
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">Assolutamente. Offriamo opzioni vegetariane, vegane, senza glutine e halal. Si prega di informarci di eventuali allergie o esigenze alimentari al momento della prenotazione.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Posso organizzare un evento privato da Napoletana?
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">Sì! La nostra sala privata può ospitare fino a 30 persone e l'intera struttura fino a 120. Offriamo menù su misura per cene aziendali, compleanni, anniversari e matrimoni.</div>
+      </div>
+      <div class="faq-item">
+        <div class="faq-question" onclick="toggleFaq(this)">
+          Qual è la vostra policy di cancellazione?
+          <i class="fa-solid fa-chevron-down"></i>
+        </div>
+        <div class="faq-answer">Chiediamo gentilmente che le cancellazioni vengano effettuate almeno 24 ore prima dell'orario di prenotazione. Per gruppi di 8 o più persone è richiesto un preavviso di 48 ore.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text"><i class="fa-solid fa-fire-flame-simple"></i> Napoletana</span>
+      <p>Una celebrazione dell'autentica cucina italiana nel cuore del Cairo. Fatto con amore, servito con orgoglio dal 1998.</p>
+      <div class="social-icons">
+        <span class="social-icon"><i class="fa-brands fa-facebook-f"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-instagram"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-x-twitter"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-tripadvisor"></i></span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Navigazione</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Chi Siamo</a></li>
+        <li><a href="contact.html">Contatti</a></li>
+        <li><a href="#reserve">Prenotazioni</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Cucina</h5>
+      <ul>
+        <li><a href="#">Antipasti</a></li>
+        <li><a href="#">Pasta &amp; Risotto</a></li>
+        <li><a href="#">Pizze</a></li>
+        <li><a href="#">Secondi</a></li>
+        <li><a href="#">Dolci</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contatti</h5>
+      <ul>
+        <li><a href="#"><i class="fa-solid fa-location-dot" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> 14 Via Roma, Il Cairo</a></li>
+        <li><a href="tel:+201234567890"><i class="fa-solid fa-phone" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> +20 123 456 7890</a></li>
+        <li><a href="mailto:info@napoletana.eg"><i class="fa-solid fa-envelope" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> info@napoletana.eg</a></li>
+        <li><a href="https://maps.google.com" target="_blank"><i class="fa-solid fa-map" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Napoletana. Tutti i diritti riservati.</span>
+    <span>Fatto con <i class="fa-solid fa-heart" style="color:var(--clr-gold-dim);"></i> al Cairo</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+<script>
+  // Tab switcher
+  function switchTab(panel) {
+    const panels = ['reservation','contact','account'];
+    document.querySelectorAll('.form-tab').forEach((btn,i) => btn.classList.toggle('active', panels[i] === panel));
+    document.querySelectorAll('.form-panel').forEach(p => p.classList.remove('active'));
+    document.getElementById('panel-'+panel).classList.add('active');
+    const s = document.getElementById('formSuccess');
+    if (s) s.style.display = 'none';
+  }
+
+  // FAQ accordion
+  function toggleFaq(el) {
+    const item = el.parentElement;
+    const wasOpen = item.classList.contains('open');
+    document.querySelectorAll('.faq-item').forEach(i => i.classList.remove('open'));
+    if (!wasOpen) item.classList.add('open');
+  }
+
+  // Account form validation
+  const accountForm = document.getElementById('accountForm');
+  if (accountForm) {
+    function showE(id, msg) { const e=document.getElementById(id); if(e){e.textContent=msg;e.classList.add('visible');} }
+    function clearE(id) { const e=document.getElementById(id); if(e) e.classList.remove('visible'); }
+
+    accountForm.addEventListener('submit', function(e) {
+      e.preventDefault();
+      let valid = true;
+      const email    = document.getElementById('acc-email');
+      const password = document.getElementById('acc-password');
+      const fullname = document.getElementById('acc-fullname');
+
+      ['acc-emailError','acc-passwordError','acc-fullnameError'].forEach(clearE);
+      [email,password,fullname].forEach(f => f.classList.remove('error'));
+
+      if (!email.value.trim()) {
+        showE('acc-emailError','Email obbligatoria.'); email.classList.add('error'); valid=false;
+      } else if (!/^[^\s@]+@azhar\.edu\.eg$/i.test(email.value.trim())) {
+        showE('acc-emailError','Email deve terminare con @azhar.edu.eg'); email.classList.add('error'); valid=false;
+      }
+      if (!password.value.trim()) {
+        showE('acc-passwordError','Password obbligatoria.'); password.classList.add('error'); valid=false;
+      } else if (password.value.length < 8) {
+        showE('acc-passwordError','La password deve avere almeno 8 caratteri.'); password.classList.add('error'); valid=false;
+      }
+      if (!fullname.value.trim()) {
+        showE('acc-fullnameError','Nome completo obbligatorio.'); fullname.classList.add('error'); valid=false;
+      }
+
+      if (valid) {
+        const s = document.getElementById('formSuccess');
+        if (s) { s.style.display='flex'; s.scrollIntoView({behavior:'smooth',block:'center'}); }
+        accountForm.reset();
+        setTimeout(() => { if(s) s.style.display='none'; }, 6000);
+      }
+    });
+  }
+</script>
+</body>
+</html>

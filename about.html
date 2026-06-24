@@ -1,0 +1,313 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Chi Siamo — Napoletana</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400;1,600&family=Lora:ital,wght@0,400;0,500;1,400&family=Cinzel:wght@400;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <link rel="stylesheet" href="css/style.css" />
+  <style>
+    .cert-box {
+      background: var(--clr-card);
+      border: 1px solid var(--clr-border);
+      border-left: 2px solid var(--clr-gold-dim);
+      padding: 1.5rem 1.8rem;
+      margin-top: 2.5rem;
+    }
+    .cert-box h4 { color: var(--clr-cream); margin-bottom: .2rem; font-size: 1rem; }
+    .cert-box h5 { color: var(--clr-gold); margin-bottom: .4rem; font-size: .9rem; font-family: var(--ff-accent); letter-spacing: .1em; font-weight:400; }
+    .cert-box h6 { margin-bottom: .5rem; }
+    .cert-box p  { font-size: .85rem; color: var(--clr-muted); margin: 0; }
+  </style>
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="nav-inner">
+    <a href="index.html" class="nav-logo">
+      <i class="fa-solid fa-fire-flame-simple"></i> Napoletana
+    </a>
+    <button class="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html" class="active">Chi Siamo</a></li>
+      <li><a href="contact.html">Contatti</a></li>
+      <li><a href="contact.html#reserve" class="nav-reserve">Prenota</a></li>
+    </ul>
+  </div>
+</nav>
+
+<!-- PAGE HEADER -->
+<header class="page-header">
+  <div class="page-header-bg"></div>
+  <div class="page-header-content">
+    <span class="section-label">La Nostra Storia</span>
+    <h1>Chi <em>Siamo</em></h1>
+    <!-- Inline CSS: breadcrumb -->
+    <p style="font-size:.82rem;color:rgba(240,232,216,.5);font-family:'Cinzel',serif;letter-spacing:.12em;margin:0;">
+      <a href="index.html" style="color:var(--clr-gold);">Home</a>
+      <span style="margin:0 .5rem;">/</span>Chi Siamo
+    </p>
+  </div>
+</header>
+
+<!-- OUR STORY -->
+<section>
+  <div class="container">
+    <div class="about-split">
+
+      <div class="about-img-wrap reveal">
+        <img class="about-img-main"
+          src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?w=800&q=80"
+          alt="Sala del ristorante Napoletana" />
+        <div class="about-img-badge">
+          <span class="big-num">25+</span>
+          <small>Anni di Passione</small>
+        </div>
+      </div>
+
+      <div class="reveal delay-1">
+        <!-- Inline CSS demo badge -->
+        <span style="display:inline-block;border:1px solid rgba(200,160,69,.25);padding:.28rem .9rem;font-family:'Cinzel',serif;font-size:.68rem;letter-spacing:.18em;text-transform:uppercase;color:var(--clr-gold);margin-bottom:1rem;">
+          <i class="fa-solid fa-book-open" style="margin-right:.4rem;"></i>Le Origini
+        </span>
+        <span class="section-label">Dal 1998</span>
+        <h2>Un Sogno Nato a Napoli,<br />Costruito al Cairo</h2>
+        <p>Napoletana è stata fondata nel 1998 dallo <strong style="color:var(--clr-cream);">Chef Marco Vitali</strong>, un cuoco napoletano che si innamorò del Cairo durante un tour culinario in Egitto. Tornò non come turista, ma come narratore — determinato a condividere l'anima d'Italia attraverso il cibo.</p>
+        <p>Quella che era una modesta trattoria da 30 coperti in Garden City è diventata uno dei ristoranti italiani più celebrati del Cairo, con due sedi e un servizio catering che ha servito eventi reali e conferenze internazionali.</p>
+        <p>Importiamo la farina dallo stesso mulino napoletano che usava la nonna di Marco. Il nostro olio d'oliva proviene da un uliveto di famiglia in Sicilia. Alcune cose semplicemente non compromettono.</p>
+        <div class="divider"><i class="fa-solid fa-fire-flame-simple"></i></div>
+        <div style="display:flex;gap:1rem;flex-wrap:wrap;">
+          <a href="contact.html#reserve" class="btn btn-primary"><i class="fa-solid fa-calendar-days"></i> Prenota un Tavolo</a>
+          <a href="contact.html" class="btn btn-outline"><i class="fa-solid fa-envelope"></i> Contattaci</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- VALUES -->
+<section class="bg-surface">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">I Nostri Valori</span>
+      <h2>Ciò in Cui Crediamo</h2>
+      <p>Ogni piatto, ogni sorriso, ogni momento da Napoletana è guidato da principi che teniamo cari.</p>
+    </div>
+    <div class="values-grid">
+      <div class="value-item reveal delay-1">
+        <i class="fa-solid fa-hand-holding-heart"></i>
+        <h5>Ospitalità Autentica</h5>
+        <p>Trattiamo ogni ospite come un membro della famiglia — calorosi, presenti e sinceri.</p>
+      </div>
+      <div class="value-item reveal delay-2">
+        <i class="fa-solid fa-seedling"></i>
+        <h5>Fresco &amp; Stagionale</h5>
+        <p>Il nostro menù cambia con le stagioni, utilizzando sempre i prodotti più freschi disponibili.</p>
+      </div>
+      <div class="value-item reveal delay-3">
+        <i class="fa-solid fa-book"></i>
+        <h5>Ricette Tradizionali</h5>
+        <p>Rispettiamo la tradizione — ogni ricetta affonda le radici nella storia culinaria italiana.</p>
+      </div>
+      <div class="value-item reveal delay-4">
+        <i class="fa-solid fa-earth-europe"></i>
+        <h5>Sostenibilità</h5>
+        <p>Collaboriamo con aziende agricole locali egiziane e riduciamo gli sprechi con un approvvigionamento consapevole.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- TIMELINE + AWARDS -->
+<section>
+  <div class="container">
+    <div style="display:grid;grid-template-columns:1fr 1fr;gap:5rem;align-items:start;">
+
+      <div class="reveal">
+        <span class="section-label">Il Nostro Percorso</span>
+        <h2>Tappe e Momenti</h2>
+        <p style="margin-bottom:2.5rem;">In oltre due decenni e mezzo, Napoletana è cresciuta da un sogno a un punto di riferimento — un piatto, un ospite, un ricordo alla volta.</p>
+        <div class="timeline">
+          <div class="timeline-item">
+            <div class="timeline-year">1998</div>
+            <h5>La Prima Porta Si Apre</h5>
+            <p>Lo Chef Marco apre una trattoria da 30 coperti in Garden City. La prima settimana è sold out ogni sera.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2003</div>
+            <h5>Primo Premio</h5>
+            <p>Napoletana riceve il titolo "Miglior Ristorante Italiano d'Egitto" dalla Cairo Dining Guide.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2009</div>
+            <h5>Espansione a Zamalek</h5>
+            <p>Apre una seconda sede a Zamalek con sala privata e cucina a vista.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2015</div>
+            <h5>Il Progetto Cantina</h5>
+            <p>Costruiamo la nostra cantina sotterranea — oltre 80 etichette italiane, a temperatura controllata.</p>
+          </div>
+          <div class="timeline-item">
+            <div class="timeline-year">2023</div>
+            <h5>25 Anni di Napoletana</h5>
+            <p>Celebriamo un quarto di secolo con un menù degustazione speciale e una serata di gala per 500 ospiti.</p>
+          </div>
+        </div>
+      </div>
+
+      <div class="reveal delay-1">
+        <span class="section-label">Riconoscimenti</span>
+        <h2>Premi &amp; Stampa</h2>
+        <p style="margin-bottom:2rem;">Il nostro lavoro è stato riconosciuto da critici gastronomici, riviste di settore e ospiti fedeli in tutto l'Egitto e oltre.</p>
+        <ul class="awards-list">
+          <li>
+            <i class="fa-solid fa-trophy"></i>
+            <div><strong>Miglior Ristorante Italiano — Egitto</strong><span>Cairo Dining Guide, 2003 · 2011 · 2019</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-star"></i>
+            <div><strong>Top 10 Ristoranti al Cairo</strong><span>Time Out Cairo, 2018 &amp; 2022</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-medal"></i>
+            <div><strong>Eccellenza nell'Ospitalità</strong><span>Egypt Tourism Board, 2020</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-wine-glass"></i>
+            <div><strong>Miglior Carta dei Vini — Nord Africa</strong><span>Wine &amp; Dine Magazine, 2021</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-fire"></i>
+            <div><strong>Chef Marco — Top Chef MENA</strong><span>Caterer Middle East, 2023</span></div>
+          </li>
+          <li>
+            <i class="fa-solid fa-newspaper"></i>
+            <div><strong>Citato su "La Repubblica"</strong><span>Stampa nazionale italiana, 2022</span></div>
+          </li>
+        </ul>
+
+        <div class="cert-box">
+          <h4>Autenticità Certificata</h4>
+          <h5>Verificato dalla Camera di Commercio Italiana</h5>
+          <h6>Membro dal 2005</h6>
+          <p>Napoletana è ufficialmente riconosciuto come ristorante italiano autentico dalla Camera di Commercio Italiana in Egitto — una delle meno di 12 strutture nel paese a detenere questa distinzione.</p>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- TEAM -->
+<section class="bg-surface">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-label">Le Persone Dietro la Magia</span>
+      <h2>Il Nostro Team</h2>
+      <p>Professionisti appassionati che mettono il cuore in ogni piatto e in ogni esperienza.</p>
+    </div>
+    <div class="team-grid">
+      <div class="team-card reveal delay-1">
+        <img src="https://images.unsplash.com/photo-1583394293214-0b7fbeff3b5c?w=400&q=80" alt="Chef Marco Vitali" />
+        <div class="team-card-body">
+          <h4>Chef Marco Vitali</h4>
+          <h6>Executive Chef &amp; Fondatore</h6>
+          <p>Nato a Napoli, formato all'Alma Scuola di Cucina. 30 anni di passione in ogni piatto.</p>
+        </div>
+      </div>
+      <div class="team-card reveal delay-2">
+        <img src="https://images.unsplash.com/photo-1595257841394-2deea2c60d5a?w=400&q=80" alt="Sofia Benedetti" />
+        <div class="team-card-body">
+          <h4>Sofia Benedetti</h4>
+          <h6>Pastry Chef</h6>
+          <p>Specializzata nei dolci tradizionali di Toscana e Sicilia — il suo Tiramisù è il nostro capolavoro.</p>
+        </div>
+      </div>
+      <div class="team-card reveal delay-3">
+        <img src="https://images.unsplash.com/photo-1600565193348-f74bd3c7ccdf?w=400&q=80" alt="Luca Ferraro" />
+        <div class="team-card-body">
+          <h4>Luca Ferraro</h4>
+          <h6>Head Sommelier</h6>
+          <p>Certificato WSET Livello 4, Luca cura con maestria la nostra cantina da oltre 80 etichette italiane.</p>
+        </div>
+      </div>
+      <div class="team-card reveal delay-4">
+        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="Yasmine Hassan" />
+        <div class="team-card-body">
+          <h4>Yasmine Hassan</h4>
+          <h6>Restaurant Manager</h6>
+          <p>Nata al Cairo, formata a Firenze — Yasmine garantisce che ogni visita superi le aspettative.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- QUOTE -->
+<section style="padding:4.5rem 1.5rem;">
+  <div class="container">
+    <div class="quote-block reveal" style="max-width:640px;margin:0 auto;">
+      <blockquote>"Il cibo non è solo nutrimento — è memoria, identità e amore reso visibile."</blockquote>
+      <cite>— Chef Marco Vitali</cite>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-inner">
+    <div class="footer-brand">
+      <span class="logo-text"><i class="fa-solid fa-fire-flame-simple"></i> Napoletana</span>
+      <p>Una celebrazione dell'autentica cucina italiana nel cuore del Cairo. Fatto con amore, servito con orgoglio dal 1998.</p>
+      <div class="social-icons">
+        <span class="social-icon"><i class="fa-brands fa-facebook-f"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-instagram"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-x-twitter"></i></span>
+        <span class="social-icon"><i class="fa-brands fa-tripadvisor"></i></span>
+      </div>
+    </div>
+    <div class="footer-col">
+      <h5>Navigazione</h5>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">Chi Siamo</a></li>
+        <li><a href="contact.html">Contatti</a></li>
+        <li><a href="contact.html#reserve">Prenotazioni</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Cucina</h5>
+      <ul>
+        <li><a href="#">Antipasti</a></li>
+        <li><a href="#">Pasta &amp; Risotto</a></li>
+        <li><a href="#">Pizze</a></li>
+        <li><a href="#">Secondi</a></li>
+        <li><a href="#">Dolci</a></li>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h5>Contatti</h5>
+      <ul>
+        <li><a href="#"><i class="fa-solid fa-location-dot" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> 14 Via Roma, Il Cairo</a></li>
+        <li><a href="tel:+201234567890"><i class="fa-solid fa-phone" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> +20 123 456 7890</a></li>
+        <li><a href="mailto:info@napoletana.eg"><i class="fa-solid fa-envelope" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> info@napoletana.eg</a></li>
+        <li><a href="https://maps.google.com" target="_blank"><i class="fa-solid fa-map" style="margin-right:.4rem;color:var(--clr-gold-dim);"></i> Google Maps</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="footer-bottom">
+    <span>&copy; 2025 Napoletana. Tutti i diritti riservati.</span>
+    <span>Fatto con <i class="fa-solid fa-heart" style="color:var(--clr-gold-dim);"></i> al Cairo</span>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>
